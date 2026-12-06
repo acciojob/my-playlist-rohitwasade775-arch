@@ -1,1 +1,53 @@
 /*  your css code here. If applicable */
+body {
+    background-color: rgb(204, 204, 204);
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+}
+
+h2 {
+    text-align: center;
+}
+
+ul {
+    list-style-type: none;
+}
+
+li {
+    list-style-type: none;
+    padding: 5px;
+}
+
+a {
+    text-decoration-line: none;
+    color: blue;
+}
+
+.player_one {
+    background-color: rgb(255, 255, 255);
+    padding: 10px;
+    border-radius: 10px;
+    display: block;
+    margin: auto;
+    width: 80%;
+}
+
+.player_two {
+    background-color: rgb(255, 255, 255);
+    padding: 10px;
+    border-radius: 10px;
+    display: block;
+    margin: auto;
+    width: 80%;
+}
+.box {
+    width: 600px;
+	background-color: white;
+    height: 150px;
+    border: 2px solid black;
+	padding: 20px;
+	
+}
